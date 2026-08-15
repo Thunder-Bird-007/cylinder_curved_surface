@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/simulations/m42-cylinder-csa-animation.html" }
+  ]
+}
